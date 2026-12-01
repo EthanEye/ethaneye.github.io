@@ -42,18 +42,38 @@
         <section id="projects">
             <h2>Projects</h2>
 <div class="project">
-                <h3>NeatPOS Point of Sale System</h3>
-                <p>User-friendly point of sale system built on the Java Virtual Machine for compatibility across devices. Uses a JavaFX front end with a Java bridge connecting to the Java WebEngine, which runs the HTML, CSS, and JavaScript interface. The Java backend is designed to hook up to the Stripe API for payment processing and backend services. Includes many features with more to come.</p>
-                 <details>
-                <summary style="text-decoration:underline;color: rgb(0, 0, 255);">(Will add images soon)</summary>
-
-                </details>
-
+                <h3>Alien Game (CS462 Team 9)</h3>
+                <p>Multiplayer first-person game built with a team of five for CS462, using Unity 6, Photon Fusion 2 (host mode), and URP. Players can host or join sessions of up to 6, pick up and use weapons and bags, manage a networked inventory, and fly helicopters together. The host owns the game state while clients send input each tick and route actions like pickups and boarding through validated RPCs. Also includes a single-player tutorial, a firing range, and fully rebindable controls.</p>
                 <div>
-                    <span class="tech">JavaFX</span>
+                    <span class="tech">Unity 6</span>
+                    <span class="tech">C#</span>
+                    <span class="tech">Photon Fusion 2</span>
+                    <span class="tech">Networking</span>
+                    <span class="tech">Git LFS</span>
+                </div>
+            </div>
+
+            <div class="project">
+                <h3>GuardPost</h3>
+                <p>Security guard software built to be simple: a guard app that new hires can use without training, plus clean reports for supervisors and clients. Evolved from my earlier NeatPOS project into a Spring Boot web app with real logins, Guard / Supervisor / Admin roles, and separate companies with every query scoped to the user's own company. Coming next: sites and checkpoints with printable QR codes, a guard app for shifts, QR patrol scans, and incident reports with photos, and a supervisor dashboard with daily client reports.</p>
+                <div>
+                    <span class="tech">Java</span>
+                    <span class="tech">Spring Boot</span>
+                    <span class="tech">PostgreSQL</span>
+                    <span class="tech">Docker</span>
+                    <span class="tech">Flyway</span>
                     <span class="tech">Maven</span>
-                    <span class="tech">Bash</span>
-                    <span class="tech">WebEngine</span>
+                </div>
+            </div>
+
+            <div class="project">
+                <h3>Pro AAC App</h3>
+                <p>An AAC (augmentative and alternative communication) mobile app for people who are non-speaking or lose speech at times. Shaped by feedback from AAC users: word buttons with symbols, a sentence strip that speaks aloud with a choice of voices, saved phrases, custom words with your own photos, schedules, and calm, sensory-friendly themes. Accounts and sync are handled with Supabase, including Sign in with Apple.</p>
+                <div>
+                    <span class="tech">React Native</span>
+                    <span class="tech">Expo</span>
+                    <span class="tech">TypeScript</span>
+                    <span class="tech">Supabase</span>
                 </div>
             </div>
 
@@ -98,24 +118,6 @@
                 <div class="links">
                     <a href="https://github.com/EthanEye/AssemblyFinal">GitHub Repo</a>
                     <a href="assets/demo1_2.mp4">Live Demo</a>
-                </div>
-            </div>
-
-            <div class="project">
-                <h3>Unity Multiplayer</h3>
-                <p> Project that Ive been working on and off. Includes a lobby system for players to create and join lobbys as well as full player movement control. In the future I want to turn it into a game but it was good to experiment and to improve networking skills. </p>
-                <details>
-                <summary style="text-decoration:underline;color: rgb(0, 0, 255);">Click to view images</summary>
-                <img src="assets/project3_1.png" alt="Project 3" class="project-pic">
-                <img src="assets/project3_2.png" alt="Project 3" class="project-pic">
-                <img src="assets/project3_3.png" alt="Project 3" class="project-pic">
-                </details>
-                <div>
-                    <span class="tech">C#</span>
-                    <span class="tech">Networking</span>
-                </div>
-                <div class="links">
-                    <a href="assets/demo3.mp4">Live Demo</a>
                 </div>
             </div>
 
@@ -175,6 +177,8 @@
                 <div class="skill-item">Git</div>
                 <div class="skill-item">GitHub</div>
                 <div class="skill-item">Unity</div>
+                <div class="skill-item">Spring Boot</div>
+                <div class="skill-item">React Native</div>
                 <div class="skill-item">Restful API</div>
                 <div class="skill-item">Linux</div>
             </div>
@@ -194,7 +198,7 @@
     </div>
 
     <footer>
-        <p> Last updated 9/13/26 </p>
+        <p> Last updated 12/1/26 </p>
     </footer>
 </body>
 
